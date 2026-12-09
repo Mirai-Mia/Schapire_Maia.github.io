@@ -8,69 +8,75 @@
    
    <body>
         <div class="portfolio">
-        <div class="container-menu">
-        <nav class="headeer">
-            <ul class="menu">
-                <li><a href="index.html" title="Page d'accueil"><p>Accueil</p></a></li>
-                <li><a href="#" title="Page des réalisations"><p>Réalisations</p></a></li>
-                <li><a href="contact.html" title="Page de contact"><p>Contact</p></a></li>
-            
-                <li>
-                <p>Mon super mega texte</p>
-                <ul>
-                    <li><a href="#" title="Page d'accueil"><p>alien stage</p></a></li>
-                    <li><a href="#" title="Page d'accueil"><p>orvvv</p></a></li>
-                    <li><a href="#" title="Page d'accueil"><p>pas d'idée</p></a></li>
+            <div class="container-menu">
+            <nav class="headeer">
+                <ul class="menu">
+                    <li><a href="index.html" title="Page d'accueil"><p>Accueil</p></a></li>
+                    <li><a href="#" title="Page des réalisations"><p>Réalisations</p></a></li>
+                    <li><a href="contact.html" title="Page de contact"><p>Contact</p></a></li>
+                
+                    <li>
+                    <p>Mon super mega texte</p>
+                    <ul>
+                        <li><a href="#" title="Page d'accueil"><p>alien stage</p></a></li>
+                        <li><a href="#" title="Page d'accueil"><p>orvvv</p></a></li>
+                        <li><a href="#" title="Page d'accueil"><p>pas d'idée</p></a></li>
+                    </ul>
+                    </li>
                 </ul>
-                </li>
-            </ul>
-        </nav>
-        </div> 
-        <div class="container">
-            <img src="https://cdn.prod.website-files.com/674871fcb65988aab4e39345/678530a66e42429b3322878e_Ma%C3%AFa_schapire(1)-p-500.jpg"/>
-            <div><h1>
-            Contactez-moi
-            </h1>
-            <p>UI/UX Designer</p>
+            </nav>
+            </div> 
+            <div class="container">
+                <img src="https://cdn.prod.website-files.com/674871fcb65988aab4e39345/678530a66e42429b3322878e_Ma%C3%AFa_schapire(1)-p-500.jpg"/>
+                <div><h1>
+                Contactez-moi
+                </h1>
+                <p>UI/UX Designer</p>
+                </div>
             </div>
-        </div>
 
-        <div class="container-colonnes">
+            <div class="container-colonnes">
+                
+            <div class="colonne">
+                <h2>Envoyez moi un message</h2>
+                <div class="separation"></div>
+                <div><p>maiaschapire.pro@gmail.com</p></div>
+                <div><p>06 XX XX XX XX</p></div>
+                <div><p>9 Rue des tulipes Epinay sur Seine</p></div>
             
-        <div class="colonne">
+            </div>
+            
+            
+            <div class="colonne">
             <h2>Envoyez moi un message</h2>
             <div class="separation"></div>
-            <div><p>maiaschapire.pro@gmail.com</p></div>
-            <div><p>06 XX XX XX XX</p></div>
-            <div><p>9 Rue des tulipes Epinay sur Seine</p></div>
-        
+            <form action="#">
+                <p>Vous êtes :</p>
+                <br/>
+                Sexe : <input type="radio" name="sex" value="homme"/> H <input type="radio" name="sex" value="femme"/>
+                <br/>
+                Nom :<input type="text" name="last_name" placeholder="Nom" required />
+                Prenom :<input type="text" name="last_name" placeholder="Prénom" required />
+                <br/>
+                <input type="email" name="email" placeholder="Email" required />
+                <br/>
+                Le sujet de votre message :
+                <select name="sujet">
+                    <option value="sujet_1">Demande d'information</option>
+                    <option value="sujet_1">Proposition d'entretien</option>
+                    <option value="sujet_1">Autre</option>
+                </select>
+                <br/>
+                <textarea name="message">Votre message</textarea>
+                <br/> 
+                <input type="submit" value="Valider"/>
+            </form>
+        </div>
         </div>
         
+        <footer>
+            <p>Reseaux sociaux</p>
+        </footer>
         
-        <div class="colonne">
-        <h2>Envoyez moi un message</h2>
-        <div class="separation"></div>
-        <form action="#">
-            <p>Vous êtes :</p>
-            <br/>
-            Sexe : <input type="radio" name="sex" value="homme"/> H <input type="radio" name="sex" value="femme"/>
-            <br/>
-            Nom :<input type="text" name="last_name" placeholder="Nom" required />
-            Prenom :<input type="text" name="last_name" placeholder="Prénom" required />
-             <br/>
-            <input type="email" name="email" placeholder="Email" required />
-             <br/>
-             Le sujet de votre message :
-             <select name="sujet">
-                <option value="sujet_1">Demande d'information</option>
-                <option value="sujet_1">Proposition d'entretien</option>
-                <option value="sujet_1">Autre</option>
-             </select>
-             <br/>
-            <textarea name="message">Votre message</textarea>
-            <br/> 
-            <input type="submit" value="Valider"/>
-        </form>
-        </div>
    </body>
 </html>
